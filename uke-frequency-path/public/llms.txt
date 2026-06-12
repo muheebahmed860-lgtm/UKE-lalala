@@ -1,0 +1,9 @@
+# UKE — Frequency Path
+
+> A cinematic journey where sound evolves from emotion into identity.
+
+UKE is a premium emotional music experience brand inspired by the journey of sound. The guitar represents the origin of sound — depth, emotion, and foundation. The ukulele represents evolution — lightness, identity, and freedom. The entire experience is designed as a cinematic film about music, not a traditional website.
+
+## Pages
+
+- [/](/): The cinematic landing page — enter the frequency path and explore the journey from origin to identity.
